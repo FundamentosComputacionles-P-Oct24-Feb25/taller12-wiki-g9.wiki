@@ -1,7 +1,6 @@
 # Errores de un programa
 
-![image](https://github.com/user-attachments/assets/7d4a68f0-e05a-40a5-96f7-c1ebf7734abd)
-
+![image](https://github.com/user-attachments/assets/ede1dc8f-4a20-47b7-abd2-edfd1472ac9b)
 
 ### Bryan Diaz 
 ### Bryan Villa
